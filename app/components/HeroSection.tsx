@@ -12,7 +12,7 @@ export default function HeroSection() {
   const handleCopyEmail = () => {
     navigator.clipboard.writeText(PERSONAL_INFO.email);
     setCopied(true);
-    toast.success("E-posta panoya kopyalandı! 🚀", {
+    toast.success("E-posta panoya kopyalandı!", {
       icon: "📋",
       style: {
         background: "#111827",
@@ -58,19 +58,11 @@ export default function HeroSection() {
           {/* Centered Name & Title directly under Avatar */}
           <div className="space-y-2 pt-1">
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white">
-              <span className="bg-gradient-to-r from-indigo-300 via-sky-200 to-indigo-100 bg-clip-text text-transparent">
+              <span className=" text-white bg-clip-text">
                 {PERSONAL_INFO.name}
               </span>
             </h1>
-            <p className="text-base sm:text-xl font-medium text-indigo-300/90 font-mono">
-              {PERSONAL_INFO.title}
-            </p>
           </div>
-
-          {/* Value Proposition Description */}
-          <p className="text-gray-300 text-sm sm:text-base leading-relaxed max-w-2xl mx-auto font-sans">
-            {PERSONAL_INFO.shortBio} Gerçek zamanlı donanım otomasyonlarından (C#/SignalR), bulut tabanlı SaaS platformlarına (Next.js/Firebase) ve Web3 ekosistemlerine kadar uçtan uca modern çözümler inşa ediyorum.
-          </p>
 
           {/* Action Buttons */}
           <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
@@ -106,17 +98,6 @@ export default function HeroSection() {
               </svg>
               <span>{copied ? "Kopyalandı! ✅" : "E-Posta Kopyala"}</span>
             </button>
-          </div>
-
-          {/* Quick Tech Highlights Badge Strip */}
-          <div className="pt-2 flex flex-wrap items-center justify-center gap-2 text-xs font-mono text-gray-400">
-            <span className="text-gray-500">Tech Stack:</span>
-            <span className="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-gray-300">Next.js 16</span>
-            <span className="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-gray-300">React 19</span>
-            <span className="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-gray-300">TypeScript</span>
-            <span className="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-gray-300">C# .NET</span>
-            <span className="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-gray-300">Firebase</span>
-            <span className="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-gray-300">Web3 / Bot</span>
           </div>
 
         </div>

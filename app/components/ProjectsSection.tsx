@@ -29,11 +29,8 @@ export default function ProjectsSection() {
         {/* Section Header */}
         <div className="text-center max-w-2xl mx-auto mb-10">
           <h2 className="text-3xl sm:text-4xl font-bold text-white tracking-tight">
-            Projelerim & Geliştirdiğim Sistemler
+            Projelerim
           </h2>
-          <p className="mt-3 text-gray-400 text-sm sm:text-base">
-            Gerçek kullanıcı ihtiyaçlarına hizmet eden, mimarisi özenle kurulmuş çalışmalarım.
-          </p>
         </div>
 
         {/* Category Filter Tabs */}

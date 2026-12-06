@@ -9,11 +9,8 @@ export default function GitHubSection() {
         {/* Section Header */}
         <div className="text-center max-w-2xl mx-auto mb-14">
           <h2 className="text-3xl sm:text-4xl font-bold text-white tracking-tight">
-            GitHub & Açık Kaynak Çalışmalarım
+            GitHub
           </h2>
-          <p className="mt-3 text-gray-400 text-sm sm:text-base">
-            Kodlarım, açık kaynak depolarım ve geliştirme geçmişim.
-          </p>
         </div>
 
         {/* GitHub Profile Banner Card */}
@@ -54,67 +51,6 @@ export default function GitHubSection() {
             </div>
           </div>
         </div>
-
-        {/* Repositories Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
-          {GITHUB_REPOS.map((repo, idx) => (
-            <Link
-              key={idx}
-              href={repo.url}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="glass-panel rounded-2xl p-6 border border-white/10 hover:border-emerald-500/40 transition-all duration-300 group hover:-translate-y-1 block"
-            >
-              <div className="flex items-start justify-between gap-3 mb-3">
-                <div className="flex items-center gap-2">
-                  <svg className="w-4 h-4 text-gray-400 group-hover:text-emerald-400 transition-colors" fill="currentColor" viewBox="0 0 24 24">
-                    <path fillRule="evenodd" d="M3 3a2 2 0 012-2h9.586a1 1 0 01.707.293l4.414 4.414a1 1 0 01.293.707V21a2 2 0 01-2 2H5a2 2 0 01-2-2V3zm3 4a1 1 0 011-1h6a1 1 0 110 2H7a1 1 0 01-1-1zm0 4a1 1 0 011-1h8a1 1 0 110 2H7a1 1 0 01-1-1zm0 4a1 1 0 011-1h8a1 1 0 110 2H7a1 1 0 01-1-1z" clipRule="evenodd" />
-                  </svg>
-                  <span className="text-base font-bold text-white group-hover:text-emerald-300 transition-colors font-mono">
-                    {repo.name}
-                  </span>
-                </div>
-                <span className="text-xs text-gray-500 group-hover:text-gray-300 transition-colors">
-                  ↗
-                </span>
-              </div>
-
-              <p className="text-xs sm:text-sm text-gray-400 line-clamp-2 leading-relaxed mb-4">
-                {repo.description}
-              </p>
-
-              {/* Topics */}
-              <div className="flex flex-wrap gap-1.5 mb-4">
-                {repo.topics.map((topic, tIdx) => (
-                  <span
-                    key={tIdx}
-                    className="text-[10px] font-mono px-2 py-0.5 rounded-full bg-emerald-500/10 text-emerald-300 border border-emerald-500/20"
-                  >
-                    #{topic}
-                  </span>
-                ))}
-              </div>
-
-              {/* Language & Stats */}
-              <div className="flex items-center gap-4 text-xs font-mono text-gray-400 pt-2 border-t border-white/5">
-                <div className="flex items-center gap-1.5">
-                  <span className="w-2.5 h-2.5 rounded-full bg-blue-500 inline-block" />
-                  <span>{repo.language}</span>
-                </div>
-                {repo.stars > 0 && (
-                  <div className="flex items-center gap-1">
-                    <span>★</span>
-                    <span>{repo.stars}</span>
-                  </div>
-                )}
-                <div className="text-gray-500 ml-auto">
-                  Açık Kaynak
-                </div>
-              </div>
-            </Link>
-          ))}
-        </div>
-
       </div>
     </section>
   );

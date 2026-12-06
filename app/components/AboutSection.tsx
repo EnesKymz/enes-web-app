@@ -32,11 +32,8 @@ export default function AboutSection() {
         {/* Section Header */}
         <div className="text-center max-w-2xl mx-auto mb-14">
           <h2 className="text-3xl sm:text-4xl font-bold text-white tracking-tight">
-            Hakkımda & Mühendislik Yaklaşımım
+            Hakkımda
           </h2>
-          <p className="mt-3 text-gray-400 text-sm sm:text-base">
-            Modern web teknolojilerini pratik iş modelleri ve sağlam altyapılarla buluşturuyorum.
-          </p>
         </div>
 
         {/* Bio Card */}

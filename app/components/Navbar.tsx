@@ -34,8 +34,8 @@ export default function Navbar({ viewMode, setViewMode }: NavbarProps) {
   return (
     <header
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${scrolled
-          ? "bg-[#080b11]/85 backdrop-blur-xl border-b border-white/10 shadow-xl shadow-black/30"
-          : "bg-transparent border-b border-transparent"
+        ? "bg-[#080b11]/85 backdrop-blur-xl border-b border-white/10 shadow-xl shadow-black/30"
+        : "bg-transparent border-b border-transparent"
         }`}
     >
       <div className="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
@@ -45,15 +45,6 @@ export default function Navbar({ viewMode, setViewMode }: NavbarProps) {
           className="flex items-center gap-3 group"
           onClick={() => setMobileMenuOpen(false)}
         >
-          <div className="relative w-9 h-9 rounded-full overflow-hidden ring-2 ring-indigo-500/40 group-hover:ring-indigo-400 transition-all duration-300">
-            <Image
-              src={PERSONAL_INFO.avatar}
-              alt={PERSONAL_INFO.name}
-              fill
-              className="object-cover"
-              sizes="36px"
-            />
-          </div>
           <div className="flex flex-col">
             <span className="font-semibold text-sm sm:text-base text-gray-100 group-hover:text-white transition-colors tracking-tight flex items-center gap-1.5">
               <span>{PERSONAL_INFO.name}</span>
