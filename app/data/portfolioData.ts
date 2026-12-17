@@ -3,10 +3,10 @@ export interface Project {
   title: string;
   tagline: string;
   description: string;
-  category: "SaaS & Web App" | "Otomasyon & Sistem" | "Web3 & Blockchain" | "Araştırma";
+  category: "Web App" | "Otomasyon & Sistem" | "Web3 & Blockchain" | "Araştırma";
   tags?: string[];
   role: string;
-  status: "Aktif" | "Tamamlandı" | "Geliştiriliyor";
+  status?: "Aktif" | "Tamamlandı" | "Geliştiriliyor";
   liveUrl?: string;
   githubUrl?: string;
   imageUrl?: string;
