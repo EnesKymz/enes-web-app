@@ -48,54 +48,6 @@ SaaS platformlarından gerçek zamanlı donanım otomasyonlarına, Web3 topluluk
   whatsapp: "https://wa.me/?text=Merhaba%20Enes%20Bey,%20web%20sitenizden%20ula%C5%9F%C4%B1yorum.",
 };
 
-export const SKILL_CATEGORIES: SkillCategory[] = [
-  {
-    title: "Frontend & Web Mimarisi",
-    icon: "code",
-    skills: [
-      { name: "Next.js 16 (App Router / Turbopack)", level: "İleri", highlight: true },
-      { name: "React 19 & Server Components", level: "İleri", highlight: true },
-      { name: "TypeScript", level: "İleri", highlight: true },
-      { name: "Tailwind CSS v4 & Modern UI", level: "İleri" },
-      { name: "PWA (Progressive Web Apps)", level: "İleri" },
-      { name: "State & Cache Optimization", level: "İleri" }
-    ]
-  },
-  {
-    title: "Backend & Bulut Sistemleri",
-    icon: "server",
-    skills: [
-      { name: "Node.js & Next.js Server Actions", level: "İleri", highlight: true },
-      { name: "Firebase (Firestore, Auth, Storage)", level: "İleri", highlight: true },
-      { name: "C# (.NET Core & SignalR)", level: "Yetkin", highlight: true },
-      { name: "RESTful API Mimarisi", level: "İleri" },
-      { name: "Yetkilendirme & Güvenlik (IDOR/Auth)", level: "İleri" },
-      { name: "Vercel Cron & Asenkron Kuyruklar", level: "Yetkin" }
-    ]
-  },
-  {
-    title: "Web3 & Otomasyon",
-    icon: "layers",
-    skills: [
-      { name: "Blockchain & Token Mimarisi", level: "Yetkin", highlight: true },
-      { name: "Telegram Bot API & WebApps", level: "İleri", highlight: true },
-      { name: "Web Scraping & Data Extraction", level: "İleri" },
-      { name: "Akıllı Sözleşmeler / NFT Mimarisi", level: "Yetkin" }
-    ]
-  },
-  {
-    title: "Masaüstü, Donanım & Araçlar",
-    icon: "cpu",
-    skills: [
-      { name: "Git & GitHub Versiyonlama", level: "İleri", highlight: true },
-      { name: "WPF & C# Masaüstü Geliştirme", level: "Yetkin" },
-      { name: "WebSocket / SignalR Realtime", level: "İleri" },
-      { name: "Android TV & Donanım Entegrasyonu", level: "Yetkin" },
-      { name: "Docker & CI/CD Dağıtım", level: "Yetkin" }
-    ]
-  }
-];
-
 export const PROJECTS: Project[] = [
   {
     id: "naya-ajans",
@@ -105,8 +57,7 @@ export const PROJECTS: Project[] = [
     category: "Web App",
     liveUrl: "https://nayaajans.com/",
     imageUrl: "/nayaajans-preview.png",
-    role: "Full Stack Developer & Güvenlik Mimarı",
-    status: "Aktif",
+    role: "Full Stack Developer",
     featured: true,
     metrics: "Güçlendirilmiş Role-Based Auth & Otomatik Yedekleme",
     features: [
@@ -139,7 +90,7 @@ export const PROJECTS: Project[] = [
     description: "Bilgisayar ve teknik servis işletmeleri için geliştirilmiş; cihaz kabulünden canlı müşteri durum takibine, mağaza ve depo stok yönetiminden tedarikçi faturalandırmaya kadar tüm süreçleri kapsayan uçtan uca bulut tabanlı yönetim sistemi. Gemini AI asistanı, kamera/donanım barkod okuyucu, toplu barkod ve termal servis fişi yazdırma, rol bazlı personel onay mekanizması ile aylık otomatik veritabanı yedekleme özelliklerini içerir.",
     category: "Web App",
     tags: ["Next.js 16", "React 19", "TypeScript", "Firebase", "Gemini AI", "Tailwind CSS v4"],
-    role: "Lead Full Stack Developer & Architect",
+    role: "Lead Full Stack Developer",
     status: "Aktif",
     liveUrl: "https://teknopluservis.vercel.app/",
     githubUrl: "https://github.com/EnesKymz/stoktakip",
@@ -159,7 +110,7 @@ export const PROJECTS: Project[] = [
     tagline: "Bulut tabanlı modern otopark, oto yıkama ve abone finansman SaaS platformu.",
     description: "İşletmeler için canlı kapasite ve doluluk takibi, araç giriş-çıkış zaman sayacı, WhatsApp gecikme bildirimli aylık abone yönetimi, 14 günlük net kâr/hasılat trend analizi ve termal Z-raporu fiş yazdırma yeteneğine sahip uçtan uca PWA yönetim sistemi.",
     category: "SaaS & Web App",
-    role: "Lead Full Stack Developer & Architect",
+    role: "Lead Full Stack Developer",
     status: "Aktif",
     liveUrl: "https://pasaotopark.vercel.app/",
     githubUrl: "https://github.com/EnesKymz/pasa-otopark",
@@ -233,7 +184,7 @@ export const PROJECTS: Project[] = [
     tagline: "C# SignalR ve Android TV ile donanım düzeyinde senkronize masa ve süre otomasyonu.",
     description: "WPF kasa uygulaması üzerinden Android TV'lere ve oyun konsollarına SignalR WebSocket protokolü ile anlık süre başlatma, TV açma/kapatma ve ses kontrol komutları gönderen donanım-yazılım hibrit otomasyon çözümü.",
     category: "Otomasyon & Sistem",
-    role: "System & Desktop Developer",
+    role: "System & .NET Developer",
     status: "Aktif",
     featured: false,
     features: [
