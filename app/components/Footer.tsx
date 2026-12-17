@@ -19,19 +19,19 @@ export default function Footer() {
 
           {/* Quick links */}
           <div className="flex flex-wrap items-center justify-center gap-6 text-xs text-gray-400">
-            <Link href="#hakkimda" className="hover:text-white transition-colors">
+            <Link href="/#hakkimda" className="hover:text-white transition-colors">
               Hakkımda
             </Link>
-            <Link href="#yetenekler" className="hover:text-white transition-colors">
+            <Link href="/#yetenekler" className="hover:text-white transition-colors">
               Yetenekler
             </Link>
-            <Link href="#projeler" className="hover:text-white transition-colors">
+            <Link href="/#projeler" className="hover:text-white transition-colors">
               Projeler
             </Link>
-            <Link href="#github" className="hover:text-white transition-colors">
+            <Link href="/#github" className="hover:text-white transition-colors">
               GitHub
             </Link>
-            <Link href="#iletisim" className="hover:text-white transition-colors">
+            <Link href="/#iletisim" className="hover:text-white transition-colors">
               İletişim
             </Link>
           </div>

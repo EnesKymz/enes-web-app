@@ -5,12 +5,8 @@ import Link from "next/link";
 import Image from "next/image";
 import { PERSONAL_INFO } from "../data/portfolioData";
 
-interface NavbarProps {
-  viewMode: "modern" | "ide";
-  setViewMode: (mode: "modern" | "ide") => void;
-}
 
-export default function Navbar({ viewMode, setViewMode }: NavbarProps) {
+export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
@@ -23,12 +19,12 @@ export default function Navbar({ viewMode, setViewMode }: NavbarProps) {
   }, []);
 
   const navLinks = [
-    { label: "Hakkımda", href: "#hakkimda" },
-    { label: "Yetenekler", href: "#yetenekler" },
-    { label: "Projeler", href: "#projeler" },
-    { label: "GitHub", href: "#github" },
-    { label: "Deneyim", href: "#deneyim" },
-    { label: "İletişim", href: "#iletisim" },
+    { label: "Hakkımda", href: "/#hakkimda" },
+    { label: "Yetenekler", href: "/#yetenekler" },
+    { label: "Projeler", href: "/#projeler" },
+    { label: "GitHub", href: "/#github" },
+    { label: "Deneyim", href: "/#deneyim" },
+    { label: "İletişim", href: "/#iletisim" },
   ];
 
   return (
@@ -41,7 +37,7 @@ export default function Navbar({ viewMode, setViewMode }: NavbarProps) {
       <div className="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
         {/* Brand / Logo */}
         <Link
-          href="#top"
+          href="/#top"
           className="flex items-center gap-3 group"
           onClick={() => setMobileMenuOpen(false)}
         >
@@ -70,29 +66,6 @@ export default function Navbar({ viewMode, setViewMode }: NavbarProps) {
 
         {/* Actions (View Switcher & GitHub) */}
         <div className="flex items-center gap-2">
-          {/* View Mode Switcher Button */}
-          <button
-            onClick={() => setViewMode(viewMode === "modern" ? "ide" : "modern")}
-            className="flex items-center gap-2 px-3 py-1.5 text-xs font-mono rounded-lg border border-indigo-500/30 bg-indigo-500/10 hover:bg-indigo-500/20 text-indigo-300 hover:text-indigo-200 transition-all shadow-sm cursor-pointer"
-            title="Görünüm Modunu Değiştir"
-          >
-            {viewMode === "modern" ? (
-              <>
-                <svg className="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
-                </svg>
-                <span className="hidden sm:inline">IDE Modu</span>
-              </>
-            ) : (
-              <>
-                <svg className="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z" />
-                </svg>
-                <span className="hidden sm:inline">Vitrin Modu</span>
-              </>
-            )}
-          </button>
-
           {/* GitHub Icon Link */}
           <Link
             href={PERSONAL_INFO.github}
@@ -140,18 +113,6 @@ export default function Navbar({ viewMode, setViewMode }: NavbarProps) {
               {link.label}
             </Link>
           ))}
-          <div className="pt-2 border-t border-white/10 flex items-center justify-between">
-            <span className="text-xs text-gray-400 font-mono">Görünüm:</span>
-            <button
-              onClick={() => {
-                setViewMode(viewMode === "modern" ? "ide" : "modern");
-                setMobileMenuOpen(false);
-              }}
-              className="px-3 py-1 text-xs font-mono rounded bg-indigo-500/20 text-indigo-300 border border-indigo-500/30"
-            >
-              {viewMode === "modern" ? "IDE Moduna Geç" : "Vitrin Moduna Geç"}
-            </button>
-          </div>
         </div>
       )}
     </header>

@@ -130,25 +130,6 @@ export default function ContactSection() {
                 </div>
               </Link>
             </div>
-
-            {/* Telegram Community */}
-            <Link
-              href="https://t.me/QuantumClubBot"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="glass-panel rounded-2xl p-5 border border-white/10 hover:border-sky-400/40 transition-all duration-300 group block"
-            >
-              <div className="flex items-center justify-between">
-                <div>
-                  <div className="text-xs font-mono text-gray-400">Web3 & Topluluk</div>
-                  <div className="text-sm font-bold text-white group-hover:text-sky-300">
-                    Telegram: Quantum Club Bot
-                  </div>
-                </div>
-                <span className="text-xl">✈️</span>
-              </div>
-            </Link>
-
           </div>
 
           {/* Right Column: Quick Message Form */}

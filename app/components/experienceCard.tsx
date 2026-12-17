@@ -53,12 +53,14 @@ export default function ExperienceCard() {
                     <span className="text-blue-300">category:</span>{" "}
                     <span className="text-sky-300">&quot;{item.category}&quot;,</span>
                   </p>
-                  <p>
-                    <span className="text-blue-300">techStack:</span>{" "}
-                    <span className="text-yellow-300">
-                      [{item.tags.map((t) => `"${t}"`).join(", ")}],
-                    </span>
-                  </p>
+                  {item.tags && item.tags.length > 0 && (
+                    <p>
+                      <span className="text-blue-300">techStack:</span>{" "}
+                      <span className="text-yellow-300">
+                        [{item.tags.map((t) => `"${t}"`).join(", ")}],
+                      </span>
+                    </p>
+                  )}
                   <p>
                     <span className="text-blue-300">status:</span>{" "}
                     <span className="text-green-400">&quot;{item.status}&quot;,</span>

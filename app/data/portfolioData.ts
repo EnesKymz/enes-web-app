@@ -4,7 +4,7 @@ export interface Project {
   tagline: string;
   description: string;
   category: "SaaS & Web App" | "Otomasyon & Sistem" | "Web3 & Blockchain" | "Araştırma";
-  tags: string[];
+  tags?: string[];
   role: string;
   status: "Aktif" | "Tamamlandı" | "Geliştiriliyor";
   liveUrl?: string;
@@ -41,7 +41,7 @@ Next.js (App Router, Server Actions), React 19, Firebase, modern bulut servisler
 SaaS platformlarından gerçek zamanlı donanım otomasyonlarına, Web3 topluluk botlarından uluslararası kongre düzeyinde akademik araştırmalara (IAC 2026) kadar geniş bir yelpazede uçtan uca ürünler hayata geçirdim.`,
   avatar: "/profile.jpeg",
   location: "Türkiye",
-  email: "okkeseneskaymaz@proton.me",
+  email: "okkeseneskaymaz@gmail.com",
   github: "https://github.com/EnesKymz",
   githubUsername: "EnesKymz",
   linkedin: "https://www.linkedin.com/in/okkes-enes",
@@ -99,22 +99,19 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
 export const PROJECTS: Project[] = [
   {
     id: "naya-ajans",
-    title: "Naya Ajans Yönetim & TikTok Otomasyonu",
-    tagline: "Yetenek ajansları için TikTok analitik scraper'ı, veri güvenliği ve bulut yedekleme.",
+    title: "Naya Ajans",
+    tagline: "Naya Ajans'a yaptığım öne çıkan website",
     description: "Yayıncı performansını izleyen, TikTok profil ve istatistik verilerini Apify scraper ile optimize eden; IDOR ve sunucu güvenlik açıkları kapatılmış, Vercel Cron ile aylık otomatik Gmail veritabanı yedeği alan kapsamlı yönetim paneli.",
-    category: "SaaS & Web App",
+    category: "Web App",
     liveUrl: "https://nayaajans.com/",
-    tags: ["Next.js", "TikTok Scraper API", "Firebase", "Vercel Cron", "Security"],
     imageUrl: "/nayaajans-preview.png",
     role: "Full Stack Developer & Güvenlik Mimarı",
     status: "Aktif",
     featured: true,
     metrics: "Güçlendirilmiş Role-Based Auth & Otomatik Yedekleme",
     features: [
-      "Bloklayıcı olmayan asenkron TikTok profil ve istatistik tarama motoru",
-      "Server Actions seviyesinde tam yetkilendirme ve IDOR koruması",
-      "Vercel CRON job ile periyodik bulut veritabanı yedekleme ve e-posta bildirimi",
-      "İnteraktif ödül ve çarkıfelek etkinlik yönetim modülü"
+      "Yayıcılara özel geliştirilmiş panel",
+      "Admine özel geliştirilmiş panel",
     ]
   },
   {
@@ -123,7 +120,6 @@ export const PROJECTS: Project[] = [
     tagline: "Blockchain topluluk ağı, Telegram etkileşim botu ve mini web uygulaması.",
     description: "Web3 ve kripto dünyası için özel olarak tasarlanmış topluluk etkileşim botu ve mini uygulama entegrasyonu. Kullanıcı sadakati, üyelik doğrulaması ve merkeziyetsiz ağ bağlantısı sağlar.",
     category: "Web3 & Blockchain",
-    tags: ["Blockchain", "Telegram Bot API", "Web3", "Node.js", "Next.js"],
     role: "Co-Founder & Developer",
     status: "Aktif",
     liveUrl: "https://t.me/QuantumClubBot",
@@ -139,22 +135,22 @@ export const PROJECTS: Project[] = [
   {
     id: "stoktakip",
     title: "Teknoplus Bilgisayar",
-    tagline: "Bulut tabanlı modern otopark, oto yıkama ve abone finansman SaaS platformu.",
-    description: "İşletmeler için canlı kapasite ve doluluk takibi, araç giriş-çıkış zaman sayacı, WhatsApp gecikme bildirimli aylık abone yönetimi, 14 günlük net kâr/hasılat trend analizi ve termal Z-raporu fiş yazdırma yeteneğine sahip uçtan uca PWA yönetim sistemi.",
-    category: "SaaS & Web App",
-    tags: ["Next.js 16", "Firebase", "Firestore", "PWA", "Tailwind CSS", "TypeScript"],
+    tagline: "Teknik servis, mağaza-depo stok yönetimi, barkod/fiş yazdırma ve yapay zeka destekli yönetim platformu.",
+    description: "Bilgisayar ve teknik servis işletmeleri için geliştirilmiş; cihaz kabulünden canlı müşteri durum takibine, mağaza ve depo stok yönetiminden tedarikçi faturalandırmaya kadar tüm süreçleri kapsayan uçtan uca bulut tabanlı yönetim sistemi. Gemini AI asistanı, kamera/donanım barkod okuyucu, toplu barkod ve termal servis fişi yazdırma, rol bazlı personel onay mekanizması ile aylık otomatik veritabanı yedekleme özelliklerini içerir.",
+    category: "Web App",
+    tags: ["Next.js 16", "React 19", "TypeScript", "Firebase", "Gemini AI", "Tailwind CSS v4"],
     role: "Lead Full Stack Developer & Architect",
     status: "Aktif",
     liveUrl: "https://teknopluservis.vercel.app/",
     githubUrl: "https://github.com/EnesKymz/stoktakip",
     imageUrl: "/stoktakip-preview.png",
     featured: true,
-    metrics: "10+ Aktif İşletme Modülü, Anlık Firestore Senkronizasyonu",
+    metrics: "Gerçek Zamanlı Firestore, AI Asistan & Çoklu Rol Mimarisi",
     features: [
-      "Canlı doluluk çubuğu ve geçen süreye göre dinamik tarife önerisi",
-      "Abonelik takibi: Tek tıkla WhatsApp ödeme hatırlatıcı ve UTF-8 CSV dışa aktarma",
-      "14 günlük gelir/masraf/net kâr trend analizi ve termal fiş yazdırma (Z-Raporu)",
-      "PWA desteğiyle masaüstü ve mobilde native uygulama deneyimi"
+      "Teknik servis kaydı, 80mm termal servis fişi yazdırma ve maskelenmiş canlı müşteri takip portalı",
+      "Mağaza-depo çift stok takibi, stok transferi, döviz kurlu tedarikçi girişi ve toplu 60x40mm barkod etiketi yazdırma",
+      "Personel portalı, admin onay/revizyon iş akışı, rol bazlı yetkilendirme ve şifre korumalı finansal kâr/zarar raporları",
+      "Google Gemini AI destekli stok/servis sorgulama asistanı ve Vercel Cron ile aylık otomatik Gmail JSON yedeği"
     ]
   },
   {
@@ -163,7 +159,6 @@ export const PROJECTS: Project[] = [
     tagline: "Bulut tabanlı modern otopark, oto yıkama ve abone finansman SaaS platformu.",
     description: "İşletmeler için canlı kapasite ve doluluk takibi, araç giriş-çıkış zaman sayacı, WhatsApp gecikme bildirimli aylık abone yönetimi, 14 günlük net kâr/hasılat trend analizi ve termal Z-raporu fiş yazdırma yeteneğine sahip uçtan uca PWA yönetim sistemi.",
     category: "SaaS & Web App",
-    tags: ["Next.js 16", "Firebase", "Firestore", "PWA", "Tailwind CSS", "TypeScript"],
     role: "Lead Full Stack Developer & Architect",
     status: "Aktif",
     liveUrl: "https://pasaotopark.vercel.app/",
@@ -180,12 +175,11 @@ export const PROJECTS: Project[] = [
   },
   {
     id: "anatolia-cafe",
-    title: "Anatolia Cafe & Akıllı Masa Sistemi",
+    title: "Anatolia Cafe",
     tagline: "QR menü, garson çağırma ve parçalı adisyon takibi sunan yeni nesil kafe otomasyonu.",
     description: "Müşterilerin masalarındaki QR kod ile doğrudan sipariş verebildiği, garson çağırma ve parçalı ödeme yapabildiği, işletme mutfağı ve kasası için senkronize PWA restoran platformu.",
     category: "Otomasyon & Sistem",
     liveUrl: "https://anatoliacafe.vercel.app/",
-    tags: ["Next.js 16", "QR Menu", "PWA", "Realtime DB", "Tailwind CSS"],
     role: "Full Stack Developer",
     imageUrl: "/anatoliacafe-preview.png",
     status: "Aktif",
@@ -203,7 +197,6 @@ export const PROJECTS: Project[] = [
     tagline: "Blockchain tabanlı uydu verisi pazaryeri ve ikincil piyasa araştırma modeli.",
     description: "77. Uluslararası Uzay Kongresi'nde (IAC 2026 Antalya) sunulmak üzere geliştirilen akademik araştırma ve sistem mimarisi. Geleneksel 'Minimum Sipariş Alanı' bariyerini Fractional NFT ve mekânsal parçalanabilirlik algoritmasıyla ortadan kaldırır.",
     category: "Araştırma",
-    tags: ["Blockchain", "Research Paper", "Fractional NFTs", "GIS", "Akademik"],
     role: "Araştırmacı & Sistem Mimarı",
     status: "Tamamlandı",
     featured: true,
@@ -240,7 +233,6 @@ export const PROJECTS: Project[] = [
     tagline: "C# SignalR ve Android TV ile donanım düzeyinde senkronize masa ve süre otomasyonu.",
     description: "WPF kasa uygulaması üzerinden Android TV'lere ve oyun konsollarına SignalR WebSocket protokolü ile anlık süre başlatma, TV açma/kapatma ve ses kontrol komutları gönderen donanım-yazılım hibrit otomasyon çözümü.",
     category: "Otomasyon & Sistem",
-    tags: ["C#", ".NET Core", "SignalR", "WPF", "Android TV", "WebSockets"],
     role: "System & Desktop Developer",
     status: "Aktif",
     featured: false,

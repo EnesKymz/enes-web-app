@@ -43,7 +43,7 @@ export default function CodeEditorView({ onBackToModern }: CodeEditorViewProps) 
       setTerminalOutput((prev) => [
         ...prev,
         `$ ${terminalInput}`,
-        "E-posta: okkeseneskaymaz@proton.me | GitHub: @EnesKymz",
+        "E-posta: okkeseneskaymaz@gmail.com | GitHub: @EnesKymz",
       ]);
     } else if (cmd === "switch") {
       onBackToModern();
@@ -61,7 +61,7 @@ export default function CodeEditorView({ onBackToModern }: CodeEditorViewProps) 
   return (
     <div className="min-h-screen bg-[#0d1117] flex items-center justify-center p-3 sm:p-6 md:p-10 pt-24 pb-16">
       <div className="w-full max-w-5xl bg-[#1e1e1e] rounded-2xl shadow-2xl overflow-hidden border border-gray-800 ring-1 ring-white/10">
-        
+
         {/* Editor Titlebar */}
         <div className="bg-[#252526] px-4 py-3 flex items-center justify-between border-b border-gray-800 select-none">
           <div className="flex items-center gap-2">
@@ -99,7 +99,7 @@ export default function CodeEditorView({ onBackToModern }: CodeEditorViewProps) 
 
           {/* Main Code & Components Content */}
           <div className="flex-1 p-4 sm:p-8 font-mono text-xs sm:text-sm md:text-base overflow-x-auto space-y-10">
-            
+
             {/* Header Import Comment */}
             <div className="text-gray-500 italic select-none">
               {"// --- Enes Portfolio • Next.js 16 & React 19 ---"}
