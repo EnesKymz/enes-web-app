@@ -88,18 +88,6 @@ export default function ProjectsSection() {
                   </div>
                 )}
 
-                {/* Status Badge */}
-                <div className="absolute top-3 right-3 z-10">
-                  <span
-                    className={`text-[10px] font-mono px-2.5 py-1 rounded-full border shadow-sm backdrop-blur-md ${project.status === "Aktif"
-                      ? "bg-emerald-950/80 text-emerald-300 border-emerald-500/30"
-                      : "bg-sky-950/80 text-sky-300 border-sky-500/30"
-                      }`}
-                  >
-                    {project.status}
-                  </span>
-                </div>
-
                 {/* Category Pill */}
                 <div className="absolute bottom-3 left-3 z-10">
                   <span className="text-[10px] font-mono px-2.5 py-0.5 rounded-md bg-black/75 text-gray-200 border border-white/15 backdrop-blur-md shadow-sm">
